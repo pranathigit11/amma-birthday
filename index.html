@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Amma ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░░ SCREEN 1 — INTRO ░░░ -->
+  <section id="screen-intro" class="screen active">
+    <div class="intro-bg">
+      <div class="petal" style="--d:0s;--x:10%;--s:.6"></div>
+      <div class="petal" style="--d:.8s;--x:25%;--s:.9"></div>
+      <div class="petal" style="--d:1.5s;--x:45%;--s:.5"></div>
+      <div class="petal" style="--d:.3s;--x:65%;--s:.8"></div>
+      <div class="petal" style="--d:2s;--x:80%;--s:.7"></div>
+      <div class="petal" style="--d:1.1s;--x:92%;--s:.55"></div>
+    </div>
+    <div class="intro-content">
+      <p class="tagline">get ready for something special</p>
+      <div class="heart-divider">❤</div>
+      <button id="btn-intro" class="play-btn" aria-label="Begin">
+        <span class="play-icon">▶</span>
+        <span class="btn-label">Begin</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ░░░ SCREEN 2 — ENVELOPE ░░░ -->
+  <section id="screen-envelope" class="screen">
+    <div class="envelope-scene">
+      <div id="envelope" class="envelope" role="button" aria-label="Open envelope" tabindex="0">
+        <div class="env-back"></div>
+        <div class="env-body"></div>
+        <div class="env-flap"></div>
+        <div class="env-left"></div>
+        <div class="env-right"></div>
+        <div class="env-seal">❤</div>
+      </div>
+      <p class="tap-hint" id="tap-hint">tap to open</p>
+    </div>
+  </section>
+
+  <!-- ░░░ SCREEN 3 — LETTER ░░░ -->
+  <section id="screen-letter" class="screen">
+    <div class="letter-wrap">
+      <div class="letter-paper">
+        <div class="letter-header">
+          <span class="letter-rose">✿</span>
+        </div>
+        <div class="letter-body" id="letter-body">
+          <!-- text injected by JS -->
+        </div>
+        <div class="letter-footer">
+          <span>— Pranathi </span>
+        </div>
+      </div>
+    </div>
+    <button id="btn-letter-next" class="ghost-btn hidden">our memory string →</button>
+    <audio id="voice-audio" src="voice.mp3" preload="auto"></audio>
+  </section>
+
+
+  <!-- ░░░ SCREEN 5 — MEMORY STRING ░░░ -->
+  <section id="screen-memories" class="screen">
+    <!-- Ambient floating hearts background -->
+    <div class="mem-hearts-bg" id="mem-hearts-bg"></div>
+
+    <div class="mem-header">
+      <span class="mem-title-top">✨ YOURS MOMENTS ✨</span>
+      <h2 class="mem-title">I LOVE YOU </h2>
+      <p class="mem-subtitle">U ARE AN INSPIRATION </p>
+    </div>
+
+    <!-- The rope / string -->
+    <div class="string-scene" id="string-scene">
+      <div class="rope"></div>
+      <!-- polaroid cards injected by JS -->
+    </div>
+
+    <!-- Bottom cake decoration -->
+    <div class="cake-section">
+      <div class="cake-icon">
+        <div class="cake-candle"><div class="candle-flame"></div></div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-base"></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="cake-text">Happy Birthday, Amma 🎂</p>
+    </div>
+
+    <button id="btn-memories-next" class="ghost-btn mem-next-btn">one last thing →</button>
+  </section>
+
+  <!-- ░░░ SCREEN 6 — FINAL ░░░ -->
+  <section id="screen-final" class="screen">
+    <div class="hearts-layer" id="hearts-layer"></div>
+    <div class="final-content">
+      <p class="final-line1">Happy Birthday</p>
+      <p class="final-amma">Amma</p>
+      <p class="final-heart">🎂🎂</p>
+      <p class="final-line2">THANKSS FOR ALWAYSS BEING THERE FOR MEE</p>
+    </div>
+  </section>
+
+  <!-- Global background music -->
+  <audio id="bg-music" src="music.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
